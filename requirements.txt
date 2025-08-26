@@ -1,0 +1,8 @@
+# Discord Bot Dependencies
+py-cord==2.4.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Additional utilities that might be useful
+asyncio==3.4.3
